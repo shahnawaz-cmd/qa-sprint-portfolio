@@ -1,6 +1,6 @@
 ﻿# QA Engineering Sprint Portfolio (2026)
 
-A structured, sprint-by-sprint record of **278 QA verifications** across 2026 sprints — covering E2E, API, localization, Next.js migrations, billing/checkout, and production regression signoffs.
+A structured, sprint-by-sprint record of **348 QA verifications** across 2026 sprints — covering E2E, API, localization, Next.js migrations, billing/checkout, and production regression signoffs.
 
 > **Privacy Note:** All ticket details, environments, and identifiers are anonymized to protect proprietary systems and customer data.
 
@@ -382,7 +382,103 @@ A structured, sprint-by-sprint record of **278 QA verifications** across 2026 sp
 
 ---
 
+## Core Platform (Kanban — 2025 & 2026)
+
+| Cycle | Period | Tickets Verified | Release Summary |
+| :--- | :--- | :---: | :---: |
+| Core Platform 2026 | Jan – Dec 2026 | 42 | [Release](https://github.com/shahnawaz-cmd/qa-sprint-portfolio/releases/tag/v1-2026) |
+| Core Platform 2025 | Jan – Dec 2025 | 28 | [Release](https://github.com/shahnawaz-cmd/qa-sprint-portfolio/releases/tag/v1-2025) |
+
+<details>
+<summary><strong>Core Platform (2026)</strong> — 42 Tickets Verified</summary>
+
+| # | Ticket / Task | Category | Status | Report |
+| :---: | :--- | :--- | :---: | :---: |
+| 01 | [Global] Sticker Template V4 (old) ignores all updated YMM & Specs data | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/01-global-sticker-template-v4-old-ignores-all-updat.md) |
+| 02 | Mapping antique owner's section into classic templates | Functional / E2E | PASSED | [View Report](./v1-platform/2026/02-mapping-antique-owner-s-section-into-classic-tem.md) |
+| 03 | Add link to our sites from Reports from logo, or visit site | API / Backend | PASSED | [View Report](./v1-platform/2026/03-add-link-to-our-sites-from-reports-from-logo-or.md) |
+| 04 | Fuel Economy Data Integration in WS Template | Functional / E2E | PASSED | [View Report](./v1-platform/2026/04-fuel-economy-data-integration-in-ws-template.md) |
+| 05 | Report Template - Auction Export (Hybrid Template) - If indigo down it should support Aurora | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/05-report-template-auction-export-hybrid-template-i.md) |
+| 06 | Auto renewal webhook setup for Auction export | API / Backend | PASSED | [View Report](./v1-platform/2026/06-auto-renewal-webhook-setup-for-auction-export.md) |
+| 07 | Fix Preview Analytics | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2026/07-fix-preview-analytics.md) |
+| 08 | Add LiveChat on All Reports & Stickers | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/08-add-livechat-on-all-reports-stickers.md) |
+| 09 | Update Site Settings | Functional / E2E | PASSED | [View Report](./v1-platform/2026/09-update-site-settings.md) |
+| 10 | Update Client Web App Preview Decode API | API / Backend | PASSED | [View Report](./v1-platform/2026/10-update-client-web-app-preview-decode-api.md) |
+| 11 | Fix Web Property Revist Banner Plugin | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2026/11-fix-web-property-revist-banner-plugin.md) |
+| 12 | Revisit Banner Bug | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2026/12-revisit-banner-bug.md) |
+| 13 | VIN Validation to update I & O to 1 & 0 | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/13-vin-validation-to-update-i-o-to-1-0.md) |
+| 14 | Integrate EU Auction Decode & Report | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/14-integrate-eu-auction-decode-report.md) |
+| 15 | Auction Decode (Backup) Integration | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/15-auction-decode-backup-integration.md) |
+| 16 | Auction Report (Backup) Integration | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/16-auction-report-backup-integration.md) |
+| 17 | Add Aurora Report in Admin | Admin / RBAC | PASSED | [View Report](./v1-platform/2026/17-add-aurora-report-in-admin.md) |
+| 18 | Integrate Upsell Selection in Site Settings | Functional / E2E | PASSED | [View Report](./v1-platform/2026/18-integrate-upsell-selection-in-site-settings.md) |
+| 19 | Update Vehicle Platform Data Storing with New API Structure | API / Backend | PASSED | [View Report](./v1-platform/2026/19-update-vehicle-platform-data-storing-with-new-ap.md) |
+| 20 | General Support & Operational Tasks | Functional / E2E | PASSED | [View Report](./v1-platform/2026/20-general-support-operational-tasks.md) |
+| 21 | Update Client Web App Preview Decode API | API / Backend | PASSED | [View Report](./v1-platform/2026/21-update-client-web-app-preview-decode-api.md) |
+| 22 | Member1 New Updates | Functional / E2E | PASSED | [View Report](./v1-platform/2026/22-member1-new-updates.md) |
+| 23 | Assist in Clarity Setup Review | Functional / E2E | PASSED | [View Report](./v1-platform/2026/23-assist-in-clarity-setup-review.md) |
+| 24 | Add vsr on ha proxy for production deployment | Functional / E2E | PASSED | [View Report](./v1-platform/2026/24-add-vsr-on-ha-proxy-for-production-deployment.md) |
+| 25 | BOS Updates | Functional / E2E | PASSED | [View Report](./v1-platform/2026/25-bos-updates.md) |
+| 26 | Update Paypal Payment Tracking Code | Checkout / Billing | PASSED | [View Report](./v1-platform/2026/26-update-paypal-payment-tracking-code.md) |
+| 27 | Update Preview28 | Functional / E2E | PASSED | [View Report](./v1-platform/2026/27-update-preview28.md) |
+| 28 | Amazon SES Setup | Functional / E2E | PASSED | [View Report](./v1-platform/2026/28-amazon-ses-setup.md) |
+| 29 | Fix Pending Order Issues | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2026/29-fix-pending-order-issues.md) |
+| 30 | Redeploy Web Property WP on DEV MRE Site | Functional / E2E | PASSED | [View Report](./v1-platform/2026/30-redeploy-web-property-wp-on-dev-mre-site.md) |
+| 31 | Update Admin User Feedback | Admin / RBAC | PASSED | [View Report](./v1-platform/2026/31-update-admin-user-feedback.md) |
+| 32 | Add Device in the Orders Details | Functional / E2E | PASSED | [View Report](./v1-platform/2026/32-add-device-in-the-orders-details.md) |
+| 33 | No Prev Data Bug | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2026/33-no-prev-data-bug.md) |
+| 34 | Classic Report Template Update | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/34-classic-report-template-update.md) |
+| 35 | Update Client Web App Decode API | API / Backend | PASSED | [View Report](./v1-platform/2026/35-update-client-web-app-decode-api.md) |
+| 36 | Update Classic Report & Sticker Generate Flow | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/36-update-classic-report-sticker-generate-flow.md) |
+| 37 | Update Reset Password Flow | Functional / E2E | PASSED | [View Report](./v1-platform/2026/37-update-reset-password-flow.md) |
+| 38 | Integrate Antique Report API | API / Backend | PASSED | [View Report](./v1-platform/2026/38-integrate-antique-report-api.md) |
+| 39 | Vehicle Platform Manual Input Data from SQL & Mongo | Functional / E2E | PASSED | [View Report](./v1-platform/2026/39-vehicle-platform-manual-input-data-from-sql-mong.md) |
+| 40 | Update Admin User Feedback | Admin / RBAC | PASSED | [View Report](./v1-platform/2026/40-update-admin-user-feedback.md) |
+| 41 | WS Generate Flow Logic Update | API / Backend | PASSED | [View Report](./v1-platform/2026/41-ws-generate-flow-logic-update.md) |
+| 42 | Fix Window Sticker Generate Function | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2026/42-fix-window-sticker-generate-function.md) |
+
+</details>
+
+<details>
+<summary><strong>Core Platform (2025)</strong> — 28 Tickets Verified</summary>
+
+| # | Ticket / Task | Category | Status | Report |
+| :---: | :--- | :--- | :---: | :---: |
+| 01 | Preview28 Updates | Functional / E2E | PASSED | [View Report](./v1-platform/2025/01-preview28-updates.md) |
+| 02 | Update UVC Report | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2025/02-update-uvc-report.md) |
+| 03 | Next-Gen Platform Report Recall Update | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2025/03-next-gen-platform-report-recall-update.md) |
+| 04 | Fix Vehicle Platform Report Image Expander | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2025/04-fix-vehicle-platform-report-image-expander.md) |
+| 05 | Investigate Sitemaps Issue | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2025/05-investigate-sitemaps-issue.md) |
+| 06 | Setup Logs for VIN Validation API | API / Backend | PASSED | [View Report](./v1-platform/2025/06-setup-logs-for-vin-validation-api.md) |
+| 07 | Checkout Update | Checkout / Billing | PASSED | [View Report](./v1-platform/2025/07-checkout-update.md) |
+| 08 | Amazon SES Support | Functional / E2E | PASSED | [View Report](./v1-platform/2025/08-amazon-ses-support.md) |
+| 09 | Update Admin Order Export | Admin / RBAC | PASSED | [View Report](./v1-platform/2025/09-update-admin-order-export.md) |
+| 10 | Europe Sticker Template Mapping | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2025/10-europe-sticker-template-mapping.md) |
+| 11 | Script Like Uptime Robot | Functional / E2E | PASSED | [View Report](./v1-platform/2025/11-script-like-uptime-robot.md) |
+| 12 | Reverse Proxy Issue | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2025/12-reverse-proxy-issue.md) |
+| 13 | Create Add-on Packages | Functional / E2E | PASSED | [View Report](./v1-platform/2025/13-create-add-on-packages.md) |
+| 14 | Add Domains to Server | Functional / E2E | PASSED | [View Report](./v1-platform/2025/14-add-domains-to-server.md) |
+| 15 | UTM Tracking | Functional / E2E | PASSED | [View Report](./v1-platform/2025/15-utm-tracking.md) |
+| 16 | Uncontacted/Unassigned Leads Data | Functional / E2E | PASSED | [View Report](./v1-platform/2025/16-uncontacted-unassigned-leads-data.md) |
+| 17 | Update Classic Sticker Generate Logic | API / Backend | PASSED | [View Report](./v1-platform/2025/17-update-classic-sticker-generate-logic.md) |
+| 18 | Domain Updates | Functional / E2E | PASSED | [View Report](./v1-platform/2025/18-domain-updates.md) |
+| 19 | IPV6 Phone Code Issue | Bug Fix / Regression | PASSED | [View Report](./v1-platform/2025/19-ipv6-phone-code-issue.md) |
+| 20 | Update Classic Report Generate Logic | API / Backend | PASSED | [View Report](./v1-platform/2025/20-update-classic-report-generate-logic.md) |
+| 21 | Web Platform Migration | Functional / E2E | PASSED | [View Report](./v1-platform/2025/21-web-platform-migration.md) |
+| 22 | Integrate Panther Preview Page | Functional / E2E | PASSED | [View Report](./v1-platform/2025/22-integrate-panther-preview-page.md) |
+| 23 | Auction Data from Core Platform DB | Functional / E2E | PASSED | [View Report](./v1-platform/2025/23-auction-data-from-core-platform-db.md) |
+| 24 | Delete fname from user table | Functional / E2E | PASSED | [View Report](./v1-platform/2025/24-delete-fname-from-user-table.md) |
+| 25 | Sales History Image without Blur | Functional / E2E | PASSED | [View Report](./v1-platform/2025/25-sales-history-image-without-blur.md) |
+| 26 | Update WS Generate Function | Functional / E2E | PASSED | [View Report](./v1-platform/2025/26-update-ws-generate-function.md) |
+| 27 | Fix Antique Report for Modern & Classic VINs | Vehicle Reports / VIN | PASSED | [View Report](./v1-platform/2025/27-fix-antique-report-for-modern-classic-vins.md) |
+| 28 | Checkout Page Updates | Checkout / Billing | PASSED | [View Report](./v1-platform/2025/28-checkout-page-updates.md) |
+
+</details>
+
+---
+
 ## How This Portfolio Is Organized
 - **sprints/sprint-<N>/** — One Markdown report per verified ticket so every task is individually browsable.
 - **	emplates/ticket-report.md** — Standardized QA signoff template used across sprints.
 - **GitHub Releases** — Published per sprint summarizing all verified tickets for that cycle.
+
